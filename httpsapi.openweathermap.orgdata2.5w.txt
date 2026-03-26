@@ -1,0 +1,1 @@
+https://api.openweathermap.org/data/2.5/weather?q=Kakinada&appid=f66e2491d069cc5bac729446239dd411

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+	/*Descendant selector(space)*/
+	div p{
+	color: blue;
+	}
+	/*Child Selector(>)*/
+	{
+		ul>li{
+			color:green;
+	}
+	
+        body {
+            background-color: lightblue;
+        }
+	
+        h1 {
+            color: navy;
+            margin-left: 20px;
+        }
+        h2 {
+            color: darkred;
+            margin-left: 20px;
+        }
+
+        P {
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            margin-left: 20px;
+            margin - right: 20px;}
+    </style>
+
+    
+</head>
+<body>
+    <h1>PITHAPURAM MLA GARI TALUKA</h1>
+    <h2><center>PAWAN KALAYAN</h2>
+    <img src ="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2ShFFB7gWTEuijqYSW0gxq4a8XjQEvZzsg2bASjakrRM7aCerBAWLQPYMVjFqwCSx0lJMqpqRlVkBrAU6PU27Y_6dlUP-kRnJshHgSAxIWA&s=10",alt="Pawan kalyan",width="300",height="200">
+
+    <p>Pawan kalyan is a famous Indian actor and politician.</p>
+
+    <p>He is known for his roles in Telugu cinema and has a huge fan following.</p>
+
+    <p>He is also the founder of the Jana Sena Party.</p>
+
+    <p>His dedication to both his film career and political aspirations makes him an inspiring figure.</p>
+
+    <p>Overall, Pawan kalyan is not just a hero on screen but also a hero in real life for many of his fans.</p>
+    
+</body>
+</html>
